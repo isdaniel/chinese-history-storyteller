@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:27:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:29:44 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>明代地方財政之謎：賦稅如何支撐帝國？</title>
+      <description>摘要：從洪武治下的賦制重整到張居正的一條鞭法，本片解讀明代地方財政的興衰與制度困境。探討戶口與田賦的沿革、徵糧徵役的實務、官員腐敗與農村負擔如何交織成體系崩解。最後提出對現代財政治理的反思與啟示。章節時間戳預留如下，方便快速跳轉。00:00 引子與問題提出。01:15 賦制沿革與洪武改制。03:30 地丁與布政使制度。05:45 一條鞭法的改革與侷限。08:20 官員腐敗與地方掠奪。10:50 農村負擔、流民與土地兼併。13:10 體系崩解與崇禎時期的危機。15:40 現代啟示與反思。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0209.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0209.mp3" length="10167596" type="audio/mpeg"/>
+      <pubDate>Sun, 06 Dec 2026 02:29:44 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>07:03</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>古代江防的真相：沿海如何自我保衛？｜從炮台到民兵的海疆智慧</title>
       <description>本片揭露古代中國沿海防禦的真相與演變,從南宋的海防始末到明清的衛所與巡海制度,說明防禦設施、兵制變化、民兵動員與走私挑戰的交織關係。前半段梳理重要年代、地名與實際設施,後半段評估政策成效與現代啟示,並反思國家與地方間的防務負擔分配。章節時間戳預留方便快速跳轉與教學使用。</description>
@@ -1153,16 +1163,6 @@
       <pubDate>Mon, 24 Aug 2026 21:34:45 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>08:00</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>長平之戰真相：從戰術陷阱到屠城爭議的全面解讀</title>
-      <description>長平之戰是戰國末期最殘酷的一役，如何從戰術布局演變成屠城悲劇？本片梳理導火線、兵力對比、兵法運用與史料爭議，並提出現代反思。前段為摘要：長平之戰發生於公元前260年，秦國名將白起對上趙軍主帥趙括，戰場在長平（今山西與河北交界）。後段章節時間戳預留：00:00 Hook與導言；01:10 戰役導火線；03:00 兵力比較；04:50 戰術過程上半；06:30 戰術過程下半；08:10 屠城爭議與史料；09:40 歷史意義；11:00 現代啟示與反思。</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0109.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0109.mp3" length="14556717" type="audio/mpeg"/>
-      <pubDate>Sun, 23 Aug 2026 21:28:53 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>10:06</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
