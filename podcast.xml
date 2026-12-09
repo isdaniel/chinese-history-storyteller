@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:31:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:50:09 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>邊疆屯墾的真相：漢人如何改變北方草原｜從政策到生態的千年變遷</title>
+      <description>摘要：本片探討自漢代以降漢人如何透過政策推動、農業技術與土地制度，改變北方草原的面貌與民族互動。本片梳理重要年代與地名，並從生態角度反思現代啟示。章節時間軸預留以便後製調整。00:00 開場與問題提出。01:10 漢朝屯田與邊防策略。03:00 北魏與隋唐的移民政策。05:00 明清的垦荒與屯墾制度。06:40 農業技術與灌溉改造。08:10 民族互動與同化抗爭。10:00 生態代價與草原退化。11:40 現代啟示與反思。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0212.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0212.mp3" length="9559340" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 05:50:09 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>06:38</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>女工與手工坊之謎：晚清工業化前的勞動圖景</title>
       <description>摘要：從晚清到民初的家庭工場與女工角色，如何在工資機制與社會觀感中交織出一幅多層次的勞動圖景。本片梳理1860到1911年間的城鄉手工業形態、女工生活與轉型衝擊，並提出現代啟示。章節時間軸預留如下。00:00 引言與研究問題。01:10 家庭工場的空間與生產。03:50 女工的日常與技能。06:40 工資機制與契約關係。09:20 社會觀感與性別規範。12:00 工業化初期的衝擊與調適。15:30 現代啟示與反思。</description>
@@ -1144,16 +1154,6 @@
       <pubDate>Fri, 28 Aug 2026 05:19:10 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>09:43</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>康熙之治的兩面：盛世背後的治理挑戰</title>
-      <description>康熙帝的四十餘年皇權，塑造了清代前期的輝煌與謹慎。這支影片帶你穿梭皇宮與邊關，檢視即位風波、中央與地方的權力博弈、治邊策略與經濟復甦，以及文化政策的光環與陰影。前100字摘要：從七歲即位的少年皇帝，到親政掃除攝政權的過程；從三藩之亂、台灣收復到與俄羅斯的和議；從稅制與賦役的調整到經濟與灌溉復興；還有康熙如何利用文化與典籍鞏固統治。章節時間戳（預留）：00:00 Hook / 引題 00:50 即位經過與攝政糾葛 02:10 親政與政治穩定 03:40 治邊與軍事策略 05:20 經濟復甦與民生 06:50 文化政策與學術工程 08:10 對異端與地方勢力的管控 09:20 現代啟示與反思</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0112.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0112.mp3" length="14752557" type="audio/mpeg"/>
-      <pubDate>Thu, 27 Aug 2026 00:38:26 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>10:14</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
