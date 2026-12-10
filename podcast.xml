@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:50:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:44:01 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,24 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>私塾教育的真相：從地方教材到科舉準備的教化現場</title>
+      <description>私塾不是單純的讀書場域，而是從家庭到社會的教化系統，影響個人生涯與地方秩序。這支影片從課程內容、師生關係到教材與書法，逐步揭示兒童如何被養成為科舉候選人與社會成員。章節時間軸預留以便後製編輯與索引。
+00:00 第一段 私塾的起點與社會脈絡
+01:10 第二段 地方教材與經史子集的選擇
+02:40 第三段 啟蒙課程與讀寫算的實務
+04:10 第四段 師生權力與教化技術
+05:40 第五段 科舉準備的系統化訓練
+07:10 第六段 教材、刻本與書法的社會意義
+08:40 第七段 家庭投資、階級流動與地域差異
+10:10 第八段 現代啟示與給觀眾的反思</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0213.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0213.mp3" length="10119788" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 09:44:01 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>07:01</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>邊疆屯墾的真相：漢人如何改變北方草原｜從政策到生態的千年變遷</title>
       <description>摘要：本片探討自漢代以降漢人如何透過政策推動、農業技術與土地制度，改變北方草原的面貌與民族互動。本片梳理重要年代與地名，並從生態角度反思現代啟示。章節時間軸預留以便後製調整。00:00 開場與問題提出。01:10 漢朝屯田與邊防策略。03:00 北魏與隋唐的移民政策。05:00 明清的垦荒與屯墾制度。06:40 農業技術與灌溉改造。08:10 民族互動與同化抗爭。10:00 生態代價與草原退化。11:40 現代啟示與反思。</description>
@@ -1143,17 +1161,6 @@
       <pubDate>Sat, 29 Aug 2026 03:16:48 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>11:37</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>戚繼光抗倭真相：從漁村到海防名將的策略揭秘</title>
-      <description>摘要：本片重構明代將領戚繼光面對東南沿海倭寇威脅的真實策略──從招募漁民、建立練兵體制、研創鴛鴦陣法到完善後勤保障，及其對後世海防的長期影響。透過史料與畫面化敘述，呈現一位軍事改革者如何在亂世中鍛造出秩序與制度。
-章節時間戳（預留）：0:00 引子與時代背景 / 1:20 海盜威脅的真相與範圍 / 2:40 漁村與兵源的轉化 / 4:00 練兵體制與紀效新書 /5:20 鴛鴦陣法的成因與運用 /6:40 後勤保障與海防工程 /8:00 長期影響與爭議 /9:00 現代啟示與反思</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0113.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0113.mp3" length="13999149" type="audio/mpeg"/>
-      <pubDate>Fri, 28 Aug 2026 05:19:10 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>09:43</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
