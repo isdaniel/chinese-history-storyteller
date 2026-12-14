@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:36:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:51:13 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>中國古代水利工程的真相：堤防與灌溉如何塑造文明</title>
+      <description>本片探討中國古代從堤防到灌溉的水利工程如何改變人類社會與經濟結構。本摘要揭示重要工程、技術革新、社會協作模式與維護制度，並回顧從夏商周到明清的實例與影響，帶出對現代治理的啟示。章節時間戳預留如下，供後段編輯與索引使用。00:00 開場與提出命題。01:10 古代水利的自然與文化背景。03:00 主要工程案例解讀。05:20 技術革新的細節。07:10 社會協作與行政制度。09:00 維護制度與工程壽命。11:00 經濟效應與人口遷徙。13:30 現代啟示與反思。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0217.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0217.mp3" length="10447532" type="audio/mpeg"/>
+      <pubDate>Mon, 14 Dec 2026 09:51:13 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>07:15</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>清代流民潮之謎：天災與社會移動的真相</title>
       <description>本片揭示清代流民潮的成因與路徑，探討天災、戰亂與社會結構如何形塑數十萬人的遷徙命運。前一百字摘要說明主題與核心觀點，後段列出章節時間戳以供索引。章節包含遷徙原因、路線重建、鄉村破壞樣貌、官府應對、長期社會影響，以及對現代的啟示與反思。預留時間戳格式供後製使用與觀眾快速導覽。 00:00 開場與主題引介。02:00 流民潮的誘因與天災脈絡。04:30 主要遷徙路線與人群組成。07:00 鄉村破壞與經濟瓦解。09:30 政府與社會的應對策略。12:00 案例呈現與地方紀錄。15:00 長期影響與人口重構。18:30 現代啟示與結語。</description>
@@ -1141,16 +1151,6 @@
       <pubDate>Tue, 01 Sep 2026 23:10:49 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>09:46</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>鄭成功收復台灣真相：軍事、外交與社會重建的全景解讀</title>
-      <description>摘要：本片重構鄭成功（1624–1662）從集結兵力、軍事登陸，到與荷蘭人談判、與原住民互動，以及隨後的社會與經濟重建。透過史料與學界爭議並陳，還原一個既是軍事行動，也是政權重建的歷史事件。章節時間戳（預留）：00:00 引子與背景；01:10 集結與出征；02:50 登陸戰術分析；04:30 荷蘭防守與外交；06:00 民族融合與治理；07:30 經濟復興策略；08:50 歷史定位與爭議；10:30 現代啟示與反思。</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0117.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0117.mp3" length="11316717" type="audio/mpeg"/>
-      <pubDate>Tue, 01 Sep 2026 00:27:36 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>07:51</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
