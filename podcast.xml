@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:58:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:03:40 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>流散的徽文化之謎：徽州文化如何跨地傳播？</title>
+      <description>摘要：徽州文化從徽州山川出發,透過商旅網絡、建築風格、文獻流通與地方改造,在明清以降散布全國與海內外,形成一種游離而有力的文化流動力量。本片將從文化特徵、徽商經絡、祠堂與民居建築、文獻傳播、地方影響五個面向重構徽文化流散的路徑與意義。章節時間戳預留：00:00 引子與問題提出；01:10 徽州文化核心特徵；02:50 徽商與商旅網絡；04:40 建築風格的傳播；06:30 文獻、書坊與刻書流通；08:10 地方改造與植入策略；09:50 現代啟示與反思。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0219.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0219.mp3" length="11284460" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 10:03:40 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>07:50</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>廟會經濟的真相：宗教節慶如何帶動地方商業？</title>
       <description>摘要：廟會不是單純的宗教儀式，而是縫合地方經濟、文化與社會網絡的複合體。從清代廟會的攤販鋪設到現代廟會的觀光化與在地創生，節慶如何塑造商業鏈條、催生民間娛樂、加強社會凝聚與文化傳承，是理解台灣與華人社會地方發展的關鍵。章節時間戳預留：00:00 開場與問題提出；01:10 廟會的歷史根源；02:50 節慶與社區組織；04:30 商業鏈條與供應面；06:10 民間娛樂與文化生產；07:40 城鄉互動與觀光化；09:10 現代啟示與反思。</description>
@@ -1141,16 +1151,6 @@
       <pubDate>Thu, 03 Sep 2026 23:11:00 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>07:45</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>孟母三遷的真相：古代教育如何形塑家庭與社會</title>
-      <description>孟母三遷的故事不只是童話，而是古代中國教育與家庭價值的濃縮剪影。前半段概述傳說來源與史料爭議，中段探討文化意義與家庭教育實踐，後段則延伸到社會階層與現代啟示，提醒我們重新思考教育與環境的關係。章節時間戳（預留）：0:00 引子／1:10 傳說來源／2:30 文獻討論／3:50 家庭教育視角／5:10 社會階層影響／6:30 城鄉與空間／7:50 現代啟示／9:00 結語與反思</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0119.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0119.mp3" length="10740141" type="audio/mpeg"/>
-      <pubDate>Wed, 02 Sep 2026 23:10:34 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>07:27</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
