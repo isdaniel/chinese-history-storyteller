@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:13:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:42:32 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>皇帝的旅行最後三天：古代巡幸的儀式與代價</title>
+      <description>皇帝離京三日，天下風聲變了樣。這則旁白探討古代巡幸最後三天的準備、儀式安排、地方接待、經濟負擔與政治效果，從漢唐到明清，解構帝王出行的繁文縟節與隱藏成本。章節時間戳預留：00:00 引入與背景，01:10 出發準備，03:30 儀式安排，05:40 地方接待，07:20 經濟負擔，09:00 政治效果，11:00 最後三日實錄，12:40 現代啟示。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0221.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0221.mp3" length="12511916" type="audio/mpeg"/>
+      <pubDate>Fri, 18 Dec 2026 00:42:32 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>08:41</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>古代醫療的真相：從方劑到民間療法的日常實踐</title>
       <description>從方劑的書寫到市井巷弄的療法，揭開古代醫療的日常真相。前半段聚焦醫書傳承與方劑實務，後半段剖析門診情形、民間療法與醫療經濟。片長約九分鐘，帶你理解古人如何以有限資源面對疾病。00:00 開場與主題介紹。01:10 醫書的誕生與傳抄。02:30 方劑系統與處方實務。03:50 門診現場與醫家生活。05:20 民間療法的多樣性。06:40 醫療經濟與社會影響。08:10 現代啟示與反思。</description>
@@ -1132,16 +1142,6 @@
       <pubDate>Sat, 05 Sep 2026 22:42:46 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>09:43</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>海上絲路上的江南港口：商業城市的興起真相</title>
-      <description>摘要：從宋元到明清，江南的港口如何從江河交會處的碼頭，發展成為連結世界的商業城市？本片梳理港口崛起的地理與制度條件、商品流通的具體路徑、外商與地方社會的互動、市民文化的形成，以及最終走向衰落的複合原因，試圖還原一條被浪潮與政策共同塑形的歷史脈絡。章節時間戳（預留）：00:00 開場鉤子；01:10 江南港口的地理與早期萌芽；03:20 商品流通與貿易網絡；05:30 外商交流與多元社群；07:40 市民文化與城市生活；09:50 港口治理與商業機構；12:10 衰落原因與轉折；14:30 現代啟示與反思。</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0121.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0121.mp3" length="15628077" type="audio/mpeg"/>
-      <pubDate>Fri, 04 Sep 2026 22:56:19 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>10:51</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
