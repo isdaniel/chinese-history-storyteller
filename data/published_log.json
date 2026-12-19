@@ -4420,6 +4420,26 @@
         "經濟史",
         "政治儀式"
       ]
+    },
+    {
+      "id": 222,
+      "published_at": "2026-12-19T00:39:03.802034+00:00",
+      "title": "古代印刷術的真相：從雕版到活字如何改變閱讀與世界",
+      "description": "摘要：從漢朝刻經到宋明活字，印刷技術在千年中逐步演化，促成出版業興起與知識普及，並對東亞與歐洲產生深遠影響。這部旁白帶你穿越寺院、作坊與海港，理解印刷如何保存文獻並改寫閱讀的社會結構。章節時間軸預留供後期剪輯使用。",
+      "audio_url": "https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0222.mp3",
+      "youtube_url": "https://youtu.be/_xIETpkye-g",
+      "size_bytes": 10565036,
+      "duration_str": "07:20",
+      "tags": [
+        "古代印刷術",
+        "活字",
+        "雕版印刷",
+        "中國史",
+        "知識史",
+        "出版業",
+        "文獻保存",
+        "技術演進"
+      ]
     }
   ]
 }

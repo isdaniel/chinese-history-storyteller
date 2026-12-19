@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:42:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:39:03 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>古代印刷術的真相：從雕版到活字如何改變閱讀與世界</title>
+      <description>摘要：從漢朝刻經到宋明活字，印刷技術在千年中逐步演化，促成出版業興起與知識普及，並對東亞與歐洲產生深遠影響。這部旁白帶你穿越寺院、作坊與海港，理解印刷如何保存文獻並改寫閱讀的社會結構。章節時間軸預留供後期剪輯使用。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0222.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0222.mp3" length="10565036" type="audio/mpeg"/>
+      <pubDate>Sat, 19 Dec 2026 00:39:03 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>07:20</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>皇帝的旅行最後三天：古代巡幸的儀式與代價</title>
       <description>皇帝離京三日，天下風聲變了樣。這則旁白探討古代巡幸最後三天的準備、儀式安排、地方接待、經濟負擔與政治效果，從漢唐到明清，解構帝王出行的繁文縟節與隱藏成本。章節時間戳預留：00:00 引入與背景，01:10 出發準備，03:30 儀式安排，05:40 地方接待，07:20 經濟負擔，09:00 政治效果，11:00 最後三日實錄，12:40 現代啟示。</description>
@@ -1132,16 +1142,6 @@
       <pubDate>Sun, 06 Sep 2026 22:52:56 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>09:17</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>張居正改革真相：萬曆新政的成敗與今人省思</title>
-      <description>張居正的萬曆新政，究竟是東林後浪推去的治世良方，還是壓縮民間與官僚矛盾的短暫幻象？本片梳理嘉靖末年到萬曆中期的關鍵脈絡，分解改革內容、賦役制度調整、財政整頓手法與高壓政治的代價，並解析其長期影響與現代啟示。前半段聚焦歷史脈絡與政策細節，後半段檢討成敗與給予當代治理的反思。 00:00 引入與時代背景 01:15 張居正上任與改革動機 03:40 改革核心：賦役與制度調整 06:10 財政整頓與一條鞭法 08:30 高壓手段與政治對手 11:00 改革的長期影響 13:20 現代啟示與反思</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0122.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0122.mp3" length="14009517" type="audio/mpeg"/>
-      <pubDate>Sat, 05 Sep 2026 22:42:46 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>09:43</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
