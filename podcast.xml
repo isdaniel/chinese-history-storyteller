@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:39:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 00:27:15 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,25 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>琉璃與瓷器貿易之謎：手工藝如何連接世界？</title>
+      <description>前100字摘要：從東漢窯火到大航海風浪，琉璃與瓷器不只是日用器物，而是跨越千年的技藝與交換語言。這部旁白揭示技術演進、貿易路線、市場偏好與外銷如何改變文化象徵與世界互動。章節將穿越公元一世紀至十九世紀的亞洲、歐洲與非洲港口，解析具體數據與史料證據，並提出現代啟示。
+
+00:00 第一章 起源與材料探秘
+01:10 第二章 窯場、工匠與技術傳承
+02:40 第三章 陸上絲路與早期琉璃流通
+04:05 第四章 海上絲路與瓷器的遠洋旅程
+05:40 第五章 市場偏好與設計變奏
+07:10 第六章 外銷對內需與工業化的影響
+08:35 第七章 文化象徵與權力投射
+10:00 第八章 現代啟示與反思</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0223.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0223.mp3" length="14330924" type="audio/mpeg"/>
+      <pubDate>Sun, 20 Dec 2026 00:27:15 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>09:57</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>古代印刷術的真相：從雕版到活字如何改變閱讀與世界</title>
       <description>摘要：從漢朝刻經到宋明活字，印刷技術在千年中逐步演化，促成出版業興起與知識普及，並對東亞與歐洲產生深遠影響。這部旁白帶你穿越寺院、作坊與海港，理解印刷如何保存文獻並改寫閱讀的社會結構。章節時間軸預留供後期剪輯使用。</description>
@@ -1132,16 +1151,6 @@
       <pubDate>Mon, 07 Sep 2026 23:24:58 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>10:23</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>曹操的軍事天才之謎：策略還是運氣？——從官渡到赤壁的權謀與轉折</title>
-      <description>摘要：曹操是三國時代最具爭議的軍事家與政治家。本片從戰役分析、用人之術、政治手腕到文治政策與形象演變，剖析他成功背後的策略與偶然因素，並提出現代啟示。章節預覽：00:00 引子與問題設定 01:00 官渡之戰解析 02:30 赤壁前的戰略錯誤 04:00 曹操的用人之術 05:30 政治與文治政策 06:30 形象如何被塑造 07:30 現代啟示與反思 8段旁白，帶你完整理解曹操如何在亂世中建構霸業，以及哪些屬於策略、哪些靠運氣。</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0123.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0123.mp3" length="13379373" type="audio/mpeg"/>
-      <pubDate>Sun, 06 Sep 2026 22:52:56 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>09:17</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
