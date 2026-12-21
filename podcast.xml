@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:27:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:36:08 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>古代監獄與刑法的真相：懲罰如何反映社會價值？</title>
+      <description>摘要：從秦律的嚴刑峻法到清代的地方監獄制度，懲罰不只是制裁個人，更是統治理念與社會秩序的投影。本片梳理刑法條文、監獄管理、儀式羞辱、地方實施與社會影響，探討懲罰如何形塑集體價值與日常生活。章節時間戳預留如下供參考。00:00 開場與議題引介。01:30 秦漢律法與五刑起源。03:30 唐律的書寫與施行。05:30 監獄空間與管理實務。07:30 仪式羞辱與公權力的展演。09:30 地方執行與差異化治理。11:30 社會影響與家庭紋理。13:30 現代啟示與反思。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0224.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0224.mp3" length="8699948" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 00:36:08 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>06:02</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>琉璃與瓷器貿易之謎：手工藝如何連接世界？</title>
       <description>前100字摘要：從東漢窯火到大航海風浪，琉璃與瓷器不只是日用器物，而是跨越千年的技藝與交換語言。這部旁白揭示技術演進、貿易路線、市場偏好與外銷如何改變文化象徵與世界互動。章節將穿越公元一世紀至十九世紀的亞洲、歐洲與非洲港口，解析具體數據與史料證據，並提出現代啟示。
@@ -1132,25 +1142,6 @@
       <pubDate>Tue, 08 Sep 2026 23:20:54 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>09:39</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>京杭大運河的建造真相：古代工程如何連結南北？</title>
-      <description>京杭大運河不是一條天然河流，而是一段段被人力縫合起來的南北動脈。本片梳理大運河自隋唐始建、宋元明清的擴充與維護，揭示工程規模、動員方式、運輸與經濟影響，以及長期維護的難題與現代啟示。
-
-00:00 開場與引言
-01:10 隋朝規劃與工程雛形
-03:40 勞動動員：人力、年齡與制度
-06:20 運輸功能：漕運、商流與軍事
-09:00 經濟影響：糧食、城鎮與市場
-11:30 維護挑戰：泥沙、洪水與治理
-14:10 技術演進：閘門、橋梁與疏浚
-16:40 現代啟示與反思</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0124.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0124.mp3" length="14955885" type="audio/mpeg"/>
-      <pubDate>Mon, 07 Sep 2026 23:24:58 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>10:23</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
