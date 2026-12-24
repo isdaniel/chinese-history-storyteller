@@ -4520,6 +4520,26 @@
         "供應鏈",
         "科技史"
       ]
+    },
+    {
+      "id": 227,
+      "published_at": "2026-12-24T01:44:00.412497+00:00",
+      "title": "WWW誕生之謎：Tim Berners‑Lee 的設計抉擇與全球擴散",
+      "description": "摘要：從 1989 年日內瓦的一張白紙到今日遍及全球的萬維網，本片揭示 Tim Berners‑Lee 在設計 WWW 時的核心抉擇與背後動機。解析設計目標、核心技術、早期應用、開放性決策，以及網路如何在 1990 年代初期迅速擴散到全球。章節時間戳僅供參考，方便跳轉深入細節。 00:00 開場與問題提出 01:10 設計目標與背景 04:20 URI、HTTP、HTML 的出現 07:30 早期應用與 NeXT 系統 11:00 開放性決策與 CERN 宣告 14:20 全球擴散與 Mosaic 17:50 爭議與傳說 20:30 現代啟示與反思",
+      "audio_url": "https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0227.mp3",
+      "youtube_url": "https://youtu.be/8KCRwoUCBiM",
+      "size_bytes": 12180140,
+      "duration_str": "08:27",
+      "tags": [
+        "WWW",
+        "Tim Berners-Lee",
+        "網路史",
+        "HTTP",
+        "HTML",
+        "URI",
+        "CERN",
+        "科技史"
+      ]
     }
   ]
 }

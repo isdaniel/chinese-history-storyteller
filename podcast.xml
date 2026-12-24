@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:31:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:44:00 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>WWW誕生之謎：Tim Berners‑Lee 的設計抉擇與全球擴散</title>
+      <description>摘要：從 1989 年日內瓦的一張白紙到今日遍及全球的萬維網，本片揭示 Tim Berners‑Lee 在設計 WWW 時的核心抉擇與背後動機。解析設計目標、核心技術、早期應用、開放性決策，以及網路如何在 1990 年代初期迅速擴散到全球。章節時間戳僅供參考，方便跳轉深入細節。 00:00 開場與問題提出 01:10 設計目標與背景 04:20 URI、HTTP、HTML 的出現 07:30 早期應用與 NeXT 系統 11:00 開放性決策與 CERN 宣告 14:20 全球擴散與 Mosaic 17:50 爭議與傳說 20:30 現代啟示與反思</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0227.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0227.mp3" length="12180140" type="audio/mpeg"/>
+      <pubDate>Thu, 24 Dec 2026 01:44:00 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>08:27</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>晶片設計的起源真相：從矽谷車庫到全球供應鏈的崛起</title>
       <description>本片揭開晶片設計如何從幾間車庫與實驗室萌芽，演化為今日跨國分工的產業生態。前100字摘要：追溯 1950s 矽谷到 1980s 製造分工，再到 21 世紀供應鏈挑戰與地緣政治影響，理解晶片如何改寫經濟與戰略地位。章節時間戳預留：00:00 起始引子；01:15 早期發明與人物；03:30 設計流程演進；05:40 製造分工；07:30 供應挑戰與事件；09:20 產業影響與結語。</description>
@@ -1132,16 +1142,6 @@
       <pubDate>Fri, 11 Sep 2026 23:06:45 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>07:41</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>NVIDIA 崛起真相：從繪圖卡到 AI 芯片霸主</title>
-      <description>一部穿越遊戲顯示晶片到現代 AI 資料中心的商業史。從 1990 年代的 GeForce 影像革新、CUDA 平台的戰略布局，到資料中心市場的突圍與與競爭者的拉鋸，這支影片揭示 NVIDIA 如何從繪圖卡製造商躋身AI芯片霸主，並對未來佈局做出深度解讀。章節時間戳（示意）：00:00 Hook 與背景、01:15 創業與早期產品、03:30 GPU 的遊戲革命、05:50 CUDA 的誕生與生態、08:10 資料中心的攻勢、10:40 競爭策略解析、13:00 產業挑戰與監管、15:20 現代啟示與反思。</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0127.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0127.mp3" length="14605101" type="audio/mpeg"/>
-      <pubDate>Thu, 10 Sep 2026 23:09:19 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>10:08</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
