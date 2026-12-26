@@ -4560,6 +4560,26 @@
         "產業化",
         "科技歷史"
       ]
+    },
+    {
+      "id": 229,
+      "published_at": "2026-12-26T01:36:37.604085+00:00",
+      "title": "戰略遊戲催生 AI：從棋盤走向機器學習的真相",
+      "description": "摘要：從西洋棋與圍棋的棋盤開始，看見計算機科學如何被挑戰與喚醒。這部旁白帶您跨越 1940 至 2016 年的關鍵事件，探討早期算法、計算資源限制、決定性突破與應用轉移，並在結尾進行倫理與現代啟示的反思。章節預留時間軸方便檢索。",
+      "audio_url": "https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0229.mp3",
+      "youtube_url": "https://youtu.be/yEpf1pLuIek",
+      "size_bytes": 11969324,
+      "duration_str": "08:18",
+      "tags": [
+        "AI歷史",
+        "策略遊戲",
+        "機器學習",
+        "西洋棋",
+        "圍棋",
+        "演算法",
+        "計算資源",
+        "倫理反思"
+      ]
     }
   ]
 }
