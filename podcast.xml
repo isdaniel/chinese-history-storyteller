@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:51:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:02:08 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>飛機引擎革新的真相：從活塞到渦輪的決策轉捩</title>
+      <description>本片揭示從活塞發動機到渦輪推進的關鍵轉捩，追溯 1903 年至 1950 年代的技術演進與產業角力。前 100 字摘要說明早期設計的限制、渦輪的性能優勢、製造挑戰與軍民影響。後段列出章節時間戳供參考與延伸閱讀建議。00:00 開場導入。01:10 早期活塞時代與設計思維。04:50 渦輪發展脈絡與關鍵人物。08:40 製造困難與材料科學。12:30 軍用需求如何主導改變。16:00 民航興起與產業整合。19:20 大廠競合及全球供應鏈。22:50 現代啟示與反思。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0231.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0231.mp3" length="14331500" type="audio/mpeg"/>
+      <pubDate>Mon, 28 Dec 2026 01:02:08 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>09:57</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>電報時代的真相：信息如何壓縮世界距離？</title>
       <description>本片揭示電報如何在十九世紀壓縮世界距離，從技術發明到商業模式，從戰時應用到全球網絡的形成，最後探討對現代社會的啟示。前半段重構電報的關鍵發明與技術路線，接著檢視企業與戰爭對電報擴張的推力，並說明海底電纜如何真正連接大洋兩岸。後段回到社會面向，討論時間標準化、新聞業變革與信息壟斷問題，以及當代我們該如何理解這段歷史。 00:00 引子與問題提出。01:10 技術發明與摩爾斯。03:40 商業模式與公司崛起。06:20 戰時應用與政治影響。08:50 海底電纜與全球網絡。11:30 新聞與金融的變革。13:50 日常生活與時間標準。16:20 現代啟示與反思。</description>
@@ -1114,16 +1124,6 @@
       <pubDate>Tue, 15 Sep 2026 23:31:38 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>07:52</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>從 PDA 到智慧手機：Palm 的沒落真相 — 軟體、生態與商業失衡的教訓</title>
-      <description>Palm 曾是掌上電腦時代的代名詞，如何從市場霸主走向消失，只是一個品牌衰落的故事？摘要：本片追溯 Palm 的崛起與沒落，解析市場起伏、軟體生態、關鍵商業決策與競爭壓力，並提出現代企業與消費者的啟示。章節時間戳（預留）：00:00 開場與引子 01:10 Palm 的誕生與黃金期 02:40 軟體生態與開發者社群 04:20 與手機廠商與電信業的關係 06:00 關鍵決策與錯失機會 07:30 品牌形象的流失 08:40 現代啟示與反思</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0131.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0131.mp3" length="11214765" type="audio/mpeg"/>
-      <pubDate>Mon, 14 Sep 2026 23:48:41 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>07:47</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
