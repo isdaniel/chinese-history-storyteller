@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:02:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:51:57 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>GPS 的軍民轉型真相：從戰場技術到日常工具的演進</title>
+      <description>摘要：本片揭露 GPS 如何從冷戰軍事計畫，經歷技術成熟與政策轉折，最終成為全球日常工具。故事涵蓋研發背景、軍事用途、民用解放、應用爆發與制度管理。章節時間戳預留：00:00 引子與背景、01:10 早期研究、02:40 軍事部署、04:20 民用開放、06:00 應用爆發、07:20 國際競合、08:30 制度與管理、09:40 現代啟示。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0232.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0232.mp3" length="9577196" type="audio/mpeg"/>
+      <pubDate>Tue, 29 Dec 2026 03:51:57 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>06:39</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>飛機引擎革新的真相：從活塞到渦輪的決策轉捩</title>
       <description>本片揭示從活塞發動機到渦輪推進的關鍵轉捩，追溯 1903 年至 1950 年代的技術演進與產業角力。前 100 字摘要說明早期設計的限制、渦輪的性能優勢、製造挑戰與軍民影響。後段列出章節時間戳供參考與延伸閱讀建議。00:00 開場導入。01:10 早期活塞時代與設計思維。04:50 渦輪發展脈絡與關鍵人物。08:40 製造困難與材料科學。12:30 軍用需求如何主導改變。16:00 民航興起與產業整合。19:20 大廠競合及全球供應鏈。22:50 現代啟示與反思。</description>
@@ -1114,16 +1124,6 @@
       <pubDate>Wed, 16 Sep 2026 23:38:23 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>09:39</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>GPS 的誕生真相：從軍事雷達到民用必備的轉捩</title>
-      <description>摘要：一個看似平凡的定位符號，實際上承載冷戰軍事需求、科學突破與政策抉擇的交織。這部短片梳理 GPS 的技術起源、系統演進與民用普及，並探討它如何改變個人生活與國家治理。章節時間戳（預留）：00:00 Hook與背景、01:10 早期概念與冷戰脈絡、02:40 從 TRANSIT 到 NAVSTAR、04:20 衛星與時鐘的技術挑戰、05:50 軍民雙用與政策轉折、07:20 商業化與應用爆發、08:50 社會影響與倫理議題、10:20 現代啟示與反思。</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0132.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0132.mp3" length="11350125" type="audio/mpeg"/>
-      <pubDate>Tue, 15 Sep 2026 23:31:38 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>07:52</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
