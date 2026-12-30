@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:51:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:36:35 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>開源軟體之謎：Linux 如何從黑客遊戲走向主流？</title>
+      <description>本片回溯 Linux 的起源、授權哲學、商業採用與社群治理，探索它如何在三十多年內改變科技世界並持續影響未來。前半段講述 1991 年赫爾辛基誕生的原點與自由軟體理念，後半段分析企業採用、治理機制與長期影響。時間軸預留章節：00:00 開場與疑問，01:10 起源故事，03:40 授權與哲學，06:20 商業採用案例，08:50 社群治理，11:30 長期影響，13:50 現代啟示與反思。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0233.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0233.mp3" length="11545388" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 02:36:35 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>08:01</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>GPS 的軍民轉型真相：從戰場技術到日常工具的演進</title>
       <description>摘要：本片揭露 GPS 如何從冷戰軍事計畫，經歷技術成熟與政策轉折，最終成為全球日常工具。故事涵蓋研發背景、軍事用途、民用解放、應用爆發與制度管理。章節時間戳預留：00:00 引子與背景、01:10 早期研究、02:40 軍事部署、04:20 民用開放、06:00 應用爆發、07:20 國際競合、08:30 制度與管理、09:40 現代啟示。</description>
@@ -1114,16 +1124,6 @@
       <pubDate>Thu, 17 Sep 2026 23:26:55 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>07:33</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>智慧音箱之路：從語音助手到家庭中樞的演進與啟示</title>
-      <description>摘要：從早期實驗室的語音辨識，到手機虛擬助理，再到進入客廳的智慧音箱，本片回溯技術突破、商業模式、隱私爭議與生態鏈整合，探討未來走向。本文以時間脈絡與場景具象化，帶您看見一個裝置如何改變日常。章節時間戳（預留）：00:00 開場與引子｜01:10 技術萌芽｜02:40 產業化與商業模式｜04:10 隱私與倫理｜05:40 生態鏈整合｜07:10 地區與市場差異｜08:40 未來趨勢與現代啟示</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0133.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0133.mp3" length="13900653" type="audio/mpeg"/>
-      <pubDate>Wed, 16 Sep 2026 23:38:23 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>09:39</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>

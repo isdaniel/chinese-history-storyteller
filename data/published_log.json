@@ -4640,6 +4640,26 @@
         "衛星導航",
         "政策與治理"
       ]
+    },
+    {
+      "id": 233,
+      "published_at": "2026-12-30T02:36:35.307972+00:00",
+      "title": "開源軟體之謎：Linux 如何從黑客遊戲走向主流？",
+      "description": "本片回溯 Linux 的起源、授權哲學、商業採用與社群治理，探索它如何在三十多年內改變科技世界並持續影響未來。前半段講述 1991 年赫爾辛基誕生的原點與自由軟體理念，後半段分析企業採用、治理機制與長期影響。時間軸預留章節：00:00 開場與疑問，01:10 起源故事，03:40 授權與哲學，06:20 商業採用案例，08:50 社群治理，11:30 長期影響，13:50 現代啟示與反思。",
+      "audio_url": "https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0233.mp3",
+      "youtube_url": "https://youtu.be/uPnEDCk7GHI",
+      "size_bytes": 11545388,
+      "duration_str": "08:01",
+      "tags": [
+        "Linux歷史",
+        "開源軟體",
+        "自由軟體",
+        "Linus Torvalds",
+        "GPL",
+        "科技史",
+        "商業採用",
+        "社群治理"
+      ]
     }
   ]
 }
