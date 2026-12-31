@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:36:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:08:07 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>從打孔卡到雲端：計算機存儲革命的真相</title>
+      <description>存儲技術如何從打孔卡、磁帶與硬碟演進到今天的分散式雲端服務。前 100 字摘要：追溯 19 世紀打孔卡、1950 年代磁碟誕生、RAID 的軍事與企業需求，以及 21 世紀雲端崛起與隱私爭議。透過具體年代、地點與人物軸線，揭示技術如何形塑社會治理與商業模式。章節時間戳預留：00:00 開場與導入。01:10 打孔卡與早期編程。03:20 磁帶與磁碟的出現。05:10 RAID 與容錯設計。06:50 資料中心與雲端興起。08:30 隱私、法規與治理思考。09:20 現代啟示與反思。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0234.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0234.mp3" length="10019564" type="audio/mpeg"/>
+      <pubDate>Thu, 31 Dec 2026 02:08:07 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>06:57</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>開源軟體之謎：Linux 如何從黑客遊戲走向主流？</title>
       <description>本片回溯 Linux 的起源、授權哲學、商業採用與社群治理，探索它如何在三十多年內改變科技世界並持續影響未來。前半段講述 1991 年赫爾辛基誕生的原點與自由軟體理念，後半段分析企業採用、治理機制與長期影響。時間軸預留章節：00:00 開場與疑問，01:10 起源故事，03:40 授權與哲學，06:20 商業採用案例，08:50 社群治理，11:30 長期影響，13:50 現代啟示與反思。</description>
@@ -1104,26 +1114,6 @@
       <pubDate>Fri, 18 Sep 2026 23:10:07 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>09:42</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>三星的轉型真相：從貿易商到科技巨人（策略與啟示）</title>
-      <description>摘要：從1938年一間以貿易和雜貨起家的小公司，到成為全球半導體與手機龍頭，三星的轉型之路充滿機遇、挫折與策略抉擇。本片探討早期產業基礎、多角化策略、品質革命、全球佈局與品牌挑戰，並從中抽取對現代企業的啟示。
-
-章節時間戳（預留）：
-00:00 第一章：起點與時代背景
-01:15 第二章：早期產業與資本累積
-02:40 第三章：多角化的賭注與分散風險
-04:10 第四章：進軍電子：1969年的關鍵決策
-05:40 第五章：質量革命與李健熙的改革
-07:10 第六章：全球佈局與供應鏈策略
-08:30 第七章：品牌挑戰與法律、聲譽風波
-09:50 第八章：現代啟示與給觀眾的反思</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0134.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0134.mp3" length="10887021" type="audio/mpeg"/>
-      <pubDate>Thu, 17 Sep 2026 23:26:55 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>07:33</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
