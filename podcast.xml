@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-tw</language>
-    <lastBuildDate>Fri, 01 Jan 2027 02:20:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:34:57 +0000</lastBuildDate>
     <itunes:author>Storyteller</itunes:author>
     <itunes:category text="History"/>
     <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
@@ -18,6 +18,16 @@
     </itunes:owner>
     <itunes:summary>AI 自動製作的中文歷史說書 Podcast</itunes:summary>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>隱形技術之謎：雷達與隱身如何改寫空戰｜從二戰到第五代戰機的博弈</title>
+      <description>本片回溯雷達技術與隱身科技的交鋒歷史，探索材料創新、造型設計與實戰檢驗如何重塑空戰格局。前半段聚焦雷達起源與冷戰演進，後半段解構隱身材料、形狀與真實戰績，並提出現代啟示與戰略反思。00:00 開場與主題提出。01:20 雷達萌芽與二戰關鍵場景。03:10 隱身概念與早期實驗。05:00 材料科學與吸波材料發展。06:40 隱身造型與設計挑戰。08:20 實戰檢驗與越戰、科索沃案例分析。10:00 現代戰略意義與對抗手段。11:20 結語與給觀眾的反思。</description>
+      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0236.mp3</guid>
+      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0236.mp3" length="14256044" type="audio/mpeg"/>
+      <pubDate>Sat, 02 Jan 2027 02:34:57 +0000</pubDate>
+      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
+      <itunes:duration>09:53</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>顯示技術的視覺革命：從陰影到自發光的未來</title>
       <description>摘要：從陰極射線管到 OLED 的演進，是技術路線、製造門檻與市場接受度交織的歷史。這支影片以年代與人物為脈絡，揭示能效提升與生產成本的關鍵轉折，並探討未來顯示技術可能帶來的社會影響與個人反思。章節時間軸預留供後製對照。00:00 開場與命題導入。01:10 CRT 的黃金時代與技術原理。04:00 平面化浪潮與 LCD 的崛起。07:30 背光、色彩與能效的博弈。10:20 製程門檻與面板供應鏈。13:40 OLED 的出現與成熟路徑。17:30 市場接受與應用轉折。21:00 現代啟示與給觀眾的反思。</description>
@@ -1094,16 +1104,6 @@
       <pubDate>Sun, 20 Sep 2026 23:03:13 +0000</pubDate>
       <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
       <itunes:duration>08:36</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-    </item>
-    <item>
-      <title>Nokia 教訓真相：當機與文化如何奪走王座？— 從巔峰到失落的技術轉型啟示</title>
-      <description>摘要：曾經的手機霸主如何在短短十年被翻轉？從硬體王國、系統路線、企業文化到管理決策，本片拆解 Nokia 智能轉型的關鍵節點與可學之處，並提出現代企業的反思。 00:00 Hook與導入 01:10 Nokia 的崛起與市場霸主地位 03:40 技術路線與 Symbian 的困局 06:20 文化與管理的隱性問題 09:00 MeeGo、Elop 與邁向微軟 11:40 市場回應與生態失守 14:10 關鍵時間點的決策拆解 16:50 現代啟示與給觀眾的反思</description>
-      <guid isPermaLink="false">https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0136.mp3</guid>
-      <enclosure url="https://stgstorytelleraihistory.blob.core.windows.net/podcast-episodes/ep0136.mp3" length="12304557" type="audio/mpeg"/>
-      <pubDate>Sat, 19 Sep 2026 22:50:11 +0000</pubDate>
-      <itunes:image href="https://isdaniel.github.io/chinese-history-storyteller/cover.jpg"/>
-      <itunes:duration>08:32</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
   </channel>
